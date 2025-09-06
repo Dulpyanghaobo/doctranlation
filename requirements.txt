@@ -1,0 +1,9 @@
+numpy
+opencv-python
+Pillow
+scikit-image
+thop
+torch
+onnxruntime
+torchvision
+timm
